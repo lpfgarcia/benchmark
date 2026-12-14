@@ -1,6 +1,8 @@
 # benchmark
 
-Ranks pretrained [Kumi](../kumi) checkpoints on the leaderboards of [TabArena](https://tabarena.ai) and [BeyondArena](https://arxiv.org/abs/2606.30410).
+Ranks pretrained [Kumi](https://github.com/lpfgarcia/kumi) checkpoints on the leaderboards of [TabArena](https://tabarena.ai) and [BeyondArena](https://arxiv.org/abs/2606.30410).
+
+Requires Python 3.11–3.13 and [uv](https://docs.astral.sh/uv/). `uv sync` installs Kumi and TabArena from GitHub, pinned to the commits in `pyproject.toml`.
 
 ```bash
 uv sync

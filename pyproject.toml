@@ -2,14 +2,16 @@
 name = "benchmark"
 version = "0.1.0"
 description = "Rank pretrained Kumi checkpoints on TabArena and BeyondArena"
+readme = "README.md"
 requires-python = ">=3.11,<3.14"
-dependencies = ["kumi", "tabarena[data-foundry]"]
+dependencies = [
+    "kumi",
+    "tabarena[data-foundry]",
+]
 
 [tool.uv]
 package = false
-prerelease = "if-necessary"  # TabArena needs an AutoGluon nightly
 
 [tool.uv.sources]
-kumi = { path = "../kumi", editable = true }
+kumi = { git = "https://github.com/lpfgarcia/kumi.git", rev = "674e9cfe6db9baa6c43ea50e02911706b6901e4e" }
 tabarena = { git = "https://github.com/autogluon/tabarena.git", rev = "b43f4990856110825842ad238f8f0274f456ef21", subdirectory = "packages/tabarena" }
-bencheval = { git = "https://github.com/autogluon/tabarena.git", rev = "b43f4990856110825842ad238f8f0274f456ef21", subdirectory = "packages/bencheval" }

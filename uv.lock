@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.11, <3.14"
 resolution-markers = [
     "python_full_version >= '3.12'",
@@ -309,7 +309,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "kumi", editable = "../kumi" },
+    { name = "kumi", git = "https://github.com/lpfgarcia/kumi.git?rev=674e9cfe6db9baa6c43ea50e02911706b6901e4e" },
     { name = "tabarena", extras = ["data-foundry"], git = "https://github.com/autogluon/tabarena.git?subdirectory=packages%2Ftabarena&rev=b43f4990856110825842ad238f8f0274f456ef21" },
 ]
 
@@ -1211,19 +1211,11 @@ wheels = [
 [[package]]
 name = "kumi"
 version = "0.1.0"
-source = { editable = "../kumi" }
+source = { git = "https://github.com/lpfgarcia/kumi.git?rev=674e9cfe6db9baa6c43ea50e02911706b6901e4e#674e9cfe6db9baa6c43ea50e02911706b6901e4e" }
 dependencies = [
     { name = "structured-data-models", extra = ["prior"] },
     { name = "torch" },
 ]
-
-[package.metadata]
-requires-dist = [
-    { name = "pandas", marker = "extra == 'eval'" },
-    { name = "structured-data-models", extras = ["prior"], git = "https://github.com/NVIDIA/structured-data-models.git?rev=9eb03956c861bf1468a3fe209fa6e49259ab7cbc" },
-    { name = "torch", specifier = ">=2.9" },
-]
-provides-extras = ["eval"]
 
 [[package]]
 name = "liac-arff"
