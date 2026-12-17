@@ -2,12 +2,19 @@
 
 Ranks pretrained [Kumi](https://github.com/lpfgarcia/kumi) checkpoints on the leaderboards of [TabArena](https://tabarena.ai) and [BeyondArena](https://arxiv.org/abs/2606.30410).
 
+## Install
+
 Requires Python 3.11–3.13 and [uv](https://docs.astral.sh/uv/). `uv sync` installs Kumi and TabArena from GitHub, pinned to the commits in `pyproject.toml`.
 
 ```bash
 uv sync
-uv run run_arena.py checkpoints/kumi-small-sdm.pt --arena tabareba --lite       # TabArena (first split)
-uv run run_arena.py checkpoints/kumi-small-sdm.pt --arena tabareba              # TabArena
+```
+
+## Usage
+
+```bash
+uv run run_arena.py checkpoints/kumi-small-sdm.pt --arena tabarena --lite       # TabArena (first split)
+uv run run_arena.py checkpoints/kumi-small-sdm.pt --arena tabarena              # TabArena
 uv run run_arena.py checkpoints/kumi-small-sdm.pt --arena beyondarena --lite    # BeyondArena (first split)
 uv run run_arena.py checkpoints/kumi-small-sdm.pt --arena beyondarena           # BeyondArena (core2k)
 ```
